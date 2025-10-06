@@ -1,0 +1,10 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore the SQLite database
+inventory.db
+
+# Ignore large raw data files
+data/sales.csv
+data/purchases.csv
